@@ -3,17 +3,24 @@
 PHP native (tanpa framework), OOP, MySQL (PDO).
 
 ## Cara menjalankan (XAMPP)
-1. Salin folder `sistem_cuti` ke `C:\xampp\htdocs\`.
+1. Salin folder `FP_sistem_cuti` ke `C:\xampp\htdocs\`.
 2. Nyalakan Apache dan MySQL di XAMPP Control Panel.
 3. Buka http://localhost/phpmyadmin lalu Import file `database/db_cuti.sql`.
 4. Salin `config/config.example.php` menjadi `config/config.local.php`, lalu isi user/password MySQL.
-5. Buka http://localhost/sistem_cuti/
+5. Buka http://localhost/FP_sistem_cuti/
+
+## Cara menjalankan (Laragon)
+1. Salin folder `FP_sistem_cuti` ke `C:\laragon\www\`.
+2. Buka Laragon, klik **Start All**.
+3. Buka phpMyAdmin lalu Import file `database/db_cuti.sql`.
+4. Salin `config/config.example.php` menjadi `config/config.local.php`, lalu isi user/password MySQL.
+5. Buka http://localhost/FP_sistem_cuti/
 
 ## Akun dummy (password semua: `password`)
 | Role | Email | Password |
 |---|---|---|
 | HRD | hrd@perusahaan.com | password |
-| Atasan | budi@perusahaan.com | password |
+| Atasan | leader@perusahaan.com | password |
 | Karyawan | zaki@perusahaan.com | password |
 
 ## Struktur
