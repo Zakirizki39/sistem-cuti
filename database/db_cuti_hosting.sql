@@ -101,6 +101,6 @@ SELECT k.id, j.id, YEAR(CURDATE()), j.jatah_hari
 FROM karyawan k CROSS JOIN jenis_cuti j;
 
 INSERT INTO pengajuan_cuti
-(karyawan_id, jenis_cuti_id, tanggal_mulai, tanggal_selesai, jumlah_hari, alasan, status)
+(karyawan_id, jenis_cuti_id, tanggal_mulai, tanggal_selesai, jumlah_hari, alasan, status, atasan_id)
 VALUES
-(3, 1, '2026-12-22', '2026-12-24', 3, 'Liburan akhir tahun bersama keluarga', 'menunggu_atasan');
+(3, 1, '2026-12-22', '2026-12-24', 3, 'Liburan akhir tahun bersama keluarga', 'menunggu_atasan', 2);
